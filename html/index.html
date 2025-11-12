@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leveling System</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  </head>
+  <body>
+    <div id="app" style="display: none">
+      <div class="container">
+        <div class="sidebar">
+          <div class="sidebar-header">
+            <h1>
+              🏙️ Ciel City<br /><span style="font-size: 16px; opacity: 0.8">Leveling System</span>
+            </h1>
+            <button class="close-btn" onclick="closeUI()">✕</button>
+          </div>
+          <div class="sidebar-menu">
+            <div class="menu-item active" onclick="showLevels()">
+              <span class="menu-icon">📊</span>
+              <span class="menu-text">レベル</span>
+            </div>
+            <div class="menu-item" onclick="showRankings()">
+              <span class="menu-icon">🏆</span>
+              <span class="menu-text">ランキング</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="main-content">
+          <div id="levels-view" class="content-view">
+            <div id="job-list" class="job-list"></div>
+          </div>
+
+          <div id="rankings-view" class="content-view" style="display: none">
+            <div class="job-tabs">
+              <div id="job-tabs-container" class="job-tabs-container"></div>
+            </div>
+            <div id="rankings-list" class="rankings-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

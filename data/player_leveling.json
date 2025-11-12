@@ -1,0 +1,3122 @@
+{
+    "OHR44421": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 16300,
+                "level": 22,
+                "xp": 976
+            }
+        },
+        "name": "加賀 恭介"
+    },
+    "IMX23572": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 13820,
+                "level": 20,
+                "xp": 644
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 10810,
+                "level": 17,
+                "xp": 492
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 3987,
+                "level": 8,
+                "xp": 165
+            }
+        },
+        "name": "御職 刷造"
+    },
+    "AXM73736": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 8900,
+                "level": 15,
+                "xp": 269
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 5694,
+                "level": 10,
+                "xp": 632
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 1830,
+                "level": 4,
+                "xp": 285
+            }
+        },
+        "name": "久遠 遥真"
+    },
+    "YZH19651": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "さかな くん"
+    },
+    "RJO35975": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "リチャード クレメンス"
+    },
+    "FDF35196": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "ロイ ホーネット"
+    },
+    "IQZ96974": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 1038,
+                "level": 3,
+                "xp": 23
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "尾花 夏樹"
+    },
+    "NBX38479": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "真下 ハチ"
+    },
+    "LEN51544": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "神谷 さや"
+    },
+    "PIE59906": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "romio 大佐"
+    },
+    "DSG48204": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 150,
+                "level": 1,
+                "xp": 150
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 23471,
+                "level": 28,
+                "xp": 301
+            },
+            "hotdog": {
+                "total_xp": 421,
+                "level": 1,
+                "xp": 421
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "因幡 総明"
+    },
+    "GPU15259": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "翠亜 鮫汰"
+    },
+    "OXB23818": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 3947,
+                "level": 8,
+                "xp": 125
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 211,
+                "level": 1,
+                "xp": 211
+            }
+        },
+        "name": "RuLa Lue"
+    },
+    "CKJ41322": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 80,
+                "level": 1,
+                "xp": 80
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 5265,
+                "level": 10,
+                "xp": 203
+            }
+        },
+        "name": "ツメヤ ジュウショウ"
+    },
+    "GSJ37880": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 726,
+                "level": 2,
+                "xp": 226
+            }
+        },
+        "name": "空野 陽介"
+    },
+    "GJQ84617": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "桃嶺 あき"
+    },
+    "LZK15939": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "蛇島 みひろ"
+    },
+    "GTW61869": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "七瀬 なる"
+    },
+    "LLA61134": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 80,
+                "level": 1,
+                "xp": 80
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 11140,
+                "level": 17,
+                "xp": 822
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 5097,
+                "level": 10,
+                "xp": 35
+            }
+        },
+        "name": "樽馬　 神"
+    },
+    "NBZ73101": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 915,
+                "level": 2,
+                "xp": 415
+            }
+        },
+        "name": "南野 隼人"
+    },
+    "NRR42712": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 4937,
+                "level": 9,
+                "xp": 504
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "五月雨 りゅう"
+    },
+    "BJM01233": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 14644,
+                "level": 21,
+                "xp": 420
+            },
+            "mining": {
+                "total_xp": 1235,
+                "level": 3,
+                "xp": 220
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "土田 はつ"
+    },
+    "WLM21558": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "天野 蜆"
+    },
+    "SGR07558": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 5459,
+                "level": 10,
+                "xp": 397
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "玩具 ライツォイ"
+    },
+    "YOO29213": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 380,
+                "level": 1,
+                "xp": 380
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 75,
+                "level": 1,
+                "xp": 75
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "狼野 むぎ"
+    },
+    "TAR28725": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "黛 小結"
+    },
+    "CIW28675": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "化ノ メメ"
+    },
+    "RUK44220": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "lil israel gangrrrrrr"
+    },
+    "GOY30101": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 7746,
+                "level": 13,
+                "xp": 646
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "ドレイク オリバー"
+    },
+    "UDV92931": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 1300,
+                "level": 3,
+                "xp": 285
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 1489,
+                "level": 3,
+                "xp": 474
+            },
+            "hotdog": {
+                "total_xp": 8,
+                "level": 1,
+                "xp": 8
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "老木 黴人"
+    },
+    "KBC71685": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "有栖川 たまこ"
+    },
+    "HOU51205": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "りる かたりな"
+    },
+    "YCE96366": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "桃嶺 ひな"
+    },
+    "KVG80997": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "千刃 れぎ"
+    },
+    "XQN94404": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 9303,
+                "level": 15,
+                "xp": 672
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "mal foyfoy"
+    },
+    "BKG68480": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 3,
+                "level": 1,
+                "xp": 3
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "園 児丹亜"
+    },
+    "FYG98523": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 27527,
+                "level": 30,
+                "xp": 1192
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "琲桐 りょぺち"
+    },
+    "VDA00704": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 155880,
+                "level": 53,
+                "xp": 11468
+            },
+            "taxi": {
+                "total_xp": 63,
+                "level": 1,
+                "xp": 63
+            },
+            "mining": {
+                "total_xp": 50359,
+                "level": 39,
+                "xp": 1884
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 27199,
+                "level": 30,
+                "xp": 864
+            }
+        },
+        "name": "モナ スティード"
+    },
+    "BRD91564": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 1625,
+                "level": 4,
+                "xp": 80
+            }
+        },
+        "name": "Worldwide Skippa"
+    },
+    "IOS97744": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 11900,
+                "level": 18,
+                "xp": 675
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 87989,
+                "level": 46,
+                "xp": 5578
+            },
+            "hotdog": {
+                "total_xp": 15,
+                "level": 1,
+                "xp": 15
+            },
+            "recycle": {
+                "total_xp": 5781,
+                "level": 11,
+                "xp": 72
+            }
+        },
+        "name": "黒鉄 シロ"
+    },
+    "VIE40331": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 536,
+                "level": 2,
+                "xp": 36
+            },
+            "mining": {
+                "total_xp": 9936,
+                "level": 16,
+                "xp": 482
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "蒼月 春羽"
+    },
+    "EQF62915": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 60,
+                "level": 1,
+                "xp": 60
+            },
+            "taxi": {
+                "total_xp": 147,
+                "level": 1,
+                "xp": 147
+            },
+            "mining": {
+                "total_xp": 78522,
+                "level": 45,
+                "xp": 2295
+            },
+            "hotdog": {
+                "total_xp": 22,
+                "level": 1,
+                "xp": 22
+            },
+            "recycle": {
+                "total_xp": 4783,
+                "level": 9,
+                "xp": 350
+            }
+        },
+        "name": "瀬名 瑞稀"
+    },
+    "BTF63851": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 30710,
+                "level": 32,
+                "xp": 818
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 11404,
+                "level": 18,
+                "xp": 179
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 14841,
+                "level": 21,
+                "xp": 617
+            }
+        },
+        "name": "なゆた そら"
+    },
+    "XUY84236": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "運営 HANI"
+    },
+    "MAG04035": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 560,
+                "level": 2,
+                "xp": 60
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 7671,
+                "level": 13,
+                "xp": 571
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 2233,
+                "level": 5,
+                "xp": 143
+            }
+        },
+        "name": "mi rin"
+    },
+    "VZM02830": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 4938,
+                "level": 9,
+                "xp": 505
+            }
+        },
+        "name": "綾波 零"
+    },
+    "PPX49241": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "営田 朝運"
+    },
+    "FDZ17304": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 11535,
+                "level": 18,
+                "xp": 310
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "えだ まめ？"
+    },
+    "OPK89165": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "support rei"
+    },
+    "HGQ01151": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 440,
+                "level": 1,
+                "xp": 440
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "唐草 瑠璃"
+    },
+    "YQY41430": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "黛 かじこ"
+    },
+    "KQT63884": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 450,
+                "level": 1,
+                "xp": 450
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "アニー 　"
+    },
+    "ZZY57866": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 103,
+                "level": 1,
+                "xp": 103
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 522,
+                "level": 2,
+                "xp": 22
+            }
+        },
+        "name": "黒井 ぷん助"
+    },
+    "KJI10221": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "海神 くらげ"
+    },
+    "RCG91095": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 38150,
+                "level": 35,
+                "xp": 1635
+            },
+            "taxi": {
+                "total_xp": 106,
+                "level": 1,
+                "xp": 106
+            },
+            "mining": {
+                "total_xp": 40435,
+                "level": 36,
+                "xp": 1304
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 1243,
+                "level": 3,
+                "xp": 228
+            }
+        },
+        "name": "Lily rara"
+    },
+    "WNS12297": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 1100,
+                "level": 3,
+                "xp": 85
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 220,
+                "level": 1,
+                "xp": 220
+            },
+            "hotdog": {
+                "total_xp": 4,
+                "level": 1,
+                "xp": 4
+            },
+            "recycle": {
+                "total_xp": 48,
+                "level": 1,
+                "xp": 48
+            }
+        },
+        "name": "果汁 なしお"
+    },
+    "CLV22745": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 72,
+                "level": 1,
+                "xp": 72
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "怒安心 信用"
+    },
+    "VVK24367": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "榊原 梨霧"
+    },
+    "AYV12517": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "阿野 ミドリ"
+    },
+    "EKW27169": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "常守 朱"
+    },
+    "XST18761": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "兎茉 やよい"
+    },
+    "LUI45626": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "越智 桐護"
+    },
+    "LSG67614": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "Berry Well"
+    },
+    "EXS53651": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 11150,
+                "level": 17,
+                "xp": 832
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "ゼロ jr"
+    },
+    "XUI09283": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "運営 A"
+    },
+    "MHL88874": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 336,
+                "level": 1,
+                "xp": 336
+            },
+            "mining": {
+                "total_xp": 10261,
+                "level": 16,
+                "xp": 807
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 1052,
+                "level": 3,
+                "xp": 37
+            }
+        },
+        "name": "愛咲 みり"
+    },
+    "EGR68918": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "そら なゆた"
+    },
+    "YKP88152": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "管 理人"
+    },
+    "QJJ62137": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "影光 玲夢"
+    },
+    "JCQ00307": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "泉 麻紀"
+    },
+    "YCE75743": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "八条院 はに"
+    },
+    "ZHR22242": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "運営 エンジニア"
+    },
+    "DRY35383": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "初保 太郎"
+    },
+    "JNY63161": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 397,
+                "level": 1,
+                "xp": 397
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 1028,
+                "level": 3,
+                "xp": 13
+            }
+        },
+        "name": "虹野 輝"
+    },
+    "OXH66172": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 39580,
+                "level": 36,
+                "xp": 449
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 108923,
+                "level": 49,
+                "xp": 4419
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 19518,
+                "level": 25,
+                "xp": 555
+            }
+        },
+        "name": "冬城 なの"
+    },
+    "UXU98246": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 210,
+                "level": 1,
+                "xp": 210
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 116730,
+                "level": 50,
+                "xp": 3499
+            }
+        },
+        "name": "代置 大地"
+    },
+    "MHT96895": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 270,
+                "level": 1,
+                "xp": 270
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "運営 Riku"
+    },
+    "ARR55093": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "柳 澪兎"
+    },
+    "UQP58716": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "衛宮 ロク"
+    },
+    "VOU86051": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 1080,
+                "level": 3,
+                "xp": 65
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 10328,
+                "level": 17,
+                "xp": 10
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 243,
+                "level": 1,
+                "xp": 243
+            }
+        },
+        "name": "ran ran"
+    },
+    "VSH88474": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 70471,
+                "level": 43,
+                "xp": 5124
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 17166,
+                "level": 23,
+                "xp": 687
+            }
+        },
+        "name": "冬城 れと"
+    },
+    "OAP72669": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "こじ こじ"
+    },
+    "IHB76288": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 105306,
+                "level": 49,
+                "xp": 802
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "土呂 光"
+    },
+    "PRJ29772": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "水無月 りお"
+    },
+    "XAT66582": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "ドレビン 839"
+    },
+    "YQJ01699": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "坂井 ねいと"
+    },
+    "ROB59995": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 1591,
+                "level": 4,
+                "xp": 46
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 4725,
+                "level": 9,
+                "xp": 292
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 13353,
+                "level": 20,
+                "xp": 177
+            }
+        },
+        "name": "マナティゴ ワルナス"
+    },
+    "GWO80917": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 295,
+                "level": 1,
+                "xp": 295
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "暁月 剣真"
+    },
+    "FXB16457": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 1700,
+                "level": 4,
+                "xp": 155
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "冬凪 雪楽"
+    },
+    "OQV68053": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 86,
+                "level": 1,
+                "xp": 86
+            },
+            "recycle": {
+                "total_xp": 3683,
+                "level": 7,
+                "xp": 455
+            }
+        },
+        "name": "只野 サトル"
+    },
+    "HWZ81247": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 1170,
+                "level": 3,
+                "xp": 155
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 1302,
+                "level": 3,
+                "xp": 287
+            }
+        },
+        "name": "波木 このは"
+    },
+    "AIR33593": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 695,
+                "level": 2,
+                "xp": 195
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "彩月 綺羅"
+    },
+    "RAG19544": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 740,
+                "level": 2,
+                "xp": 240
+            },
+            "hotdog": {
+                "total_xp": 2461,
+                "level": 5,
+                "xp": 371
+            },
+            "recycle": {
+                "total_xp": 3913,
+                "level": 8,
+                "xp": 91
+            }
+        },
+        "name": "辻 いとり"
+    },
+    "BYU64615": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 290,
+                "level": 1,
+                "xp": 290
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "ある 次郎"
+    },
+    "DQT63026": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 200,
+                "level": 1,
+                "xp": 200
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 4396,
+                "level": 8,
+                "xp": 574
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 3873,
+                "level": 8,
+                "xp": 51
+            }
+        },
+        "name": "結城 哲"
+    },
+    "BZQ03594": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "リーデル クラウス"
+    },
+    "INN57270": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "一ノ瀬 うい"
+    },
+    "NAQ24250": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 45,
+                "level": 1,
+                "xp": 45
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "高居 道"
+    },
+    "DHN25882": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 2164,
+                "level": 5,
+                "xp": 74
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 6948,
+                "level": 12,
+                "xp": 560
+            },
+            "hotdog": {
+                "total_xp": 20,
+                "level": 1,
+                "xp": 20
+            },
+            "recycle": {
+                "total_xp": 14392,
+                "level": 21,
+                "xp": 168
+            }
+        },
+        "name": "ベイブ レックス"
+    },
+    "TWG69997": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "tamu tamuvv"
+    },
+    "XMJ74389": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 20,
+                "level": 1,
+                "xp": 20
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "しっとり 湿子"
+    },
+    "TGP36809": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "山田 りくと"
+    },
+    "GDA42562": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 373,
+                "level": 1,
+                "xp": 373
+            },
+            "mining": {
+                "total_xp": 23703,
+                "level": 28,
+                "xp": 533
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 4184,
+                "level": 8,
+                "xp": 362
+            }
+        },
+        "name": "山 いちご"
+    },
+    "YNS27458": {
+        "jobs": {
+            "crafting": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "taxi": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "mining": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "hotdog": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            },
+            "recycle": {
+                "total_xp": 0,
+                "level": 1,
+                "xp": 0
+            }
+        },
+        "name": "獅子 コン"
+    }
+}
